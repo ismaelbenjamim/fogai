@@ -1,0 +1,11 @@
+# Dependências adicionais para processamento de áudios do Google Cloud PostgreSQL
+
+# PostgreSQL
+psycopg2-binary>=2.9.0
+
+# Google Cloud (opcional, se precisar baixar arquivos do Cloud Storage)
+# google-cloud-storage>=2.10.0
+
+# Para usar variáveis de ambiente
+python-dotenv>=1.0.0
+
